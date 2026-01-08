@@ -1,0 +1,9 @@
+.coppyright {
+  color: rgb(32, 76, 209);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 400;
+  margin: 0px 5px;
+  display: flex;
+  justify-content: center;
+}
